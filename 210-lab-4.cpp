@@ -1,12 +1,15 @@
 #include <iostream>
 using namespace std;
 
-int main() {
+int main()
+ {
     // complete this code in order to make it output
     // the numbers 1-100
 
-    for ()
+    for (int i = 1; i <= 100;)
+    {
         cout << i << " ";
-
+        i++;
+    }
     return 0;
 }
